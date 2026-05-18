@@ -10,9 +10,7 @@ import {
 
 import { relations } from "drizzle-orm";
 
-/* =======================
-   USERS TABLE
-======================= */
+
 export const usersTable = pgTable("users", {
   id: integer().primaryKey().generatedAlwaysAsIdentity(),
   name: varchar({ length: 255 }).notNull(),
@@ -20,9 +18,7 @@ export const usersTable = pgTable("users", {
   credits: integer().default(2),
 });
 
-/* =======================
-   COURSES TABLE
-======================= */
+
 export const coursesTable = pgTable("courses", {
   id: integer().primaryKey().generatedAlwaysAsIdentity(),
   userId: varchar({ length: 255 })
@@ -37,9 +33,6 @@ export const coursesTable = pgTable("courses", {
   createdAt: timestamp().defaultNow(),
 });
 
-/* =======================
-   CHAPTERS TABLE
-======================= */
 export const chaptersTable = pgTable("chapters", {
   id: integer().primaryKey().generatedAlwaysAsIdentity(),
 
@@ -58,10 +51,7 @@ export const chaptersTable = pgTable("chapters", {
   createdAt: timestamp().defaultNow(),
 });
 
-/* =======================
-   CHAPTER CONTENT SLIDES
-   (FIXED: nullable fields)
-======================= */
+
 export const chapterContentSlides = pgTable("chapter_content_slides", {
   id: integer().primaryKey().generatedAlwaysAsIdentity(),
 
@@ -75,18 +65,16 @@ export const chapterContentSlides = pgTable("chapter_content_slides", {
 
   audioFileName: varchar({ length: 255 }),
 
-  captions: json(),        // ✅ removed notNull
-  audioFileUrl: varchar({ length: 1024 }), // ✅ removed notNull
+  captions: json(),        
+  audioFileUrl: varchar({ length: 1024 }), 
 
   narration: json().notNull(),
   html: text(),
 
-  revealData: json(),      // ✅ removed notNull
+  revealData: json(),      
 });
 
-/* =======================
-   RELATIONS
-======================= */
+
 
 // courses → slides
 export const coursesRelations = relations(coursesTable, ({ many }) => ({

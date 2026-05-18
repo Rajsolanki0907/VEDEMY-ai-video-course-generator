@@ -15,7 +15,7 @@ export async function POST(req:NextRequest){
     //if user in db
     const users=await db.select().from(usersTable)
     .where(eq(usersTable.email, user?.primaryEmailAddress?.emailAddress))
-    //.where(eq(usersTable.email, user?.primaryEmailAddress?.emailAddress))
+    
 
     //if user is not in db then create new user
     if(users?.length===0){

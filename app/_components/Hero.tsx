@@ -24,48 +24,10 @@ function Hero() {
 
   const { user } = useUser();
   const router = useRouter();
-  // const GenerateCourseLayout = async () => {
-  //   if (!userInput) return;
-  //         const toastId = toast.loading("Generating course layout...");
-  //         const courseId = await crypto.randomUUID();
-
-
-  //   try {
-  //     setLoading(true);
-  //     const result = await axios.post("/api/generate-course-layout", {
-  //       userInput,
-  //       type,
-  //       courseId: courseId
-  //     });
-  //     console.log(result.data);
-      
-  //     //payment gateway integration pending
-  //     if(result?.data?.msg === "max limit"){
-  //       toast.error("maximum limit of free courses. Please upgrade to a paid plan to create more courses.", { id: toastId });
-  //        return;
-  //     }
-
-
-
-  //     toast.success("Course generated!", { id: toastId });
-
-  //     //navigate to course page
-  //     router.push('/course/' + courseId);
-      
-      
-  //   } catch (error) {
-  //     console.error(error);
-  //     toast.error("Something went wrong", { id: toastId });
-  //   } finally {
-  //     setLoading(false);
-  //   }
-  // };
+  
 
 
   const GenerateCourseLayout = async () => {
-  // if (!userInput) return;
-
-  
   
 
    if (!userInput.trim()) {

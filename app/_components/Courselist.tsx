@@ -9,12 +9,7 @@ export default function Courselist() {
   useEffect(() => {
       GetCourseList();
   },[] )
-  // const GetCourseList = async () => {
-  //   const result = await axios.get('/api/course');
-  //   console.log(result.data);
-  //   setCourseList(result.data);
-  //   console.log("COURSES:", courseList);
-  // }
+ 
   const GetCourseList = async () => {
   try {
     const result = await axios.get('/api/course');
