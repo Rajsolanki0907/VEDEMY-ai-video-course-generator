@@ -539,7 +539,7 @@ This project strengthened my understanding of:
 
 📧 Email: rajsolanki0907@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/raj-solanki
+💼 LinkedIn: https://www.linkedin.com/in/rajsolanki09/
 
 🐙 GitHub: https://github.com/Rajsolanki0907
 
