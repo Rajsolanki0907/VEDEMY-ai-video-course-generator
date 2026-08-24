@@ -402,7 +402,7 @@ types
 
 ## ✨ Generate Course
 
-![Generate Course](docs/generate-course.png)
+![Generate Course](docs/create-course.png)
 
 ---
 
@@ -412,9 +412,7 @@ types
 
 ---
 
-## 📖 Course Preview
 
-![Course Preview](docs/course-preview.png)
 
 ---
 
